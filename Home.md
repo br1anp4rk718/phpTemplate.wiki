@@ -44,6 +44,14 @@ PHP Logic that you need to be aware of
 * site.js - supports split testing and Funnel Event Tracking ( Lives on TCR App and is being served via GTM container to append the script to the PHP pages )
 
 
+### Current Apps that support PHP funnels
+
+* ActivatedYou
+* Gundry A 
+* Gundry B
+* UPN
+
+
 
 
 
