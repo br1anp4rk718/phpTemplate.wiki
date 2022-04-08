@@ -27,7 +27,7 @@ https://github.com/GoldenHippoMedia#your-repos-filter
 > `network.js`
 > advertisement vs advertorial - ID to target ( network-adTitle )<br>
 > `videoHelpers.js`
-> brightcove functions to utilize
+> brightcove functions 
 
 
 PHP Logic that you need to be aware of
