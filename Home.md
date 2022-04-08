@@ -6,11 +6,7 @@ https://github.com/GoldenHippoMedia#your-repos-filter
 
 # On this repo, ( if there isn't one already ) please help to transfer the theme folder into your PHP repos
 
-### -theme<br>
-> cs
-> > file one
-js
-> > file two
+![](https://s3.us-west-1.amazonaws.com/cdn.goldenhippo.com/img/phpfolderstructure.png)
 
 
 
