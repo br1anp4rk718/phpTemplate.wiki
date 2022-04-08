@@ -65,8 +65,11 @@ PHP Logic that you need to be aware of
 
 https://dash.cloudflare.com/dd2df2fcc53385a4a22ccfaa2b3a057f/thehealthiestfat.com/caching/configuration
 
+### Git Branches
 
-
-
+* Keep naming convention consistent
+* Always branch off master/main
+* Nearsure Developers still need to get code approved to merge
+*
 
 
