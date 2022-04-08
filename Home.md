@@ -40,8 +40,8 @@ PHP Logic that you need to be aware of
 
 ### Pieces that are required in order for PHP pages to work with TCR/SF
 
--PHP Configs - https://docs.google.com/document/d/1fNuXlcZ9Z-Tq488XAcdK5bDb2-QhCsVmCT0FAPMoNPM/edit )
--site.js - supports split testing and Funnel Event Tracking ( Lives on TCR App and is being served via GTM container to append the script to the PHP pages )
+* PHP Configs - https://docs.google.com/document/d/1fNuXlcZ9Z-Tq488XAcdK5bDb2-QhCsVmCT0FAPMoNPM/edit )
+* site.js - supports split testing and Funnel Event Tracking ( Lives on TCR App and is being served via GTM container to append the script to the PHP pages )
 
 
 
