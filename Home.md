@@ -13,8 +13,8 @@ https://github.com/GoldenHippoMedia#your-repos-filter
    > >   `-fonts.css`<br>
    > >`-networkSpecificBrightCoveCss.php`<br>
    > >`-variables.css`<br>
-  >`-js`<br>
-    > >`-network.js`<br>
-    > >`-videoHelpers.js`<br>
+   > >`-network.js`<br>
+   > >`-videoHelpers.js`<br>
+   `-js`<br>
 
 
