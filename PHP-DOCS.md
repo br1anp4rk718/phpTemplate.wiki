@@ -12,7 +12,7 @@ https://github.com/GoldenHippoMedia#your-repos-filter
 > `brightcove.css`
 > Default styles for brightcove<br>
 `colors.css`
-> Any variables you want to add ( brand colors )<br>
+> Brand Colors<br>
 `fonts.css`
 > font imports<br>
 `general.css`
