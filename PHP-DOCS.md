@@ -51,7 +51,12 @@ PHP Logic that you need to be aware of
 * Gundry B
 * UPN
 
+### Things to Remember
 
+* Pipelines sometimes don't trigger right away for deployments. In order to manually trigger the pipelines, follow these steps
+1. https://gitlab.com/GoldenHippoMedia/rke/websites/static-php/ Search the domain
+2. Check if the pipeline is already running with your latest commit by navigating to CI/CD -> PIPELINES
+![](https://s3.us-west-1.amazonaws.com/cdn.goldenhippo.com/img/pipeline.png)
 
 
 
