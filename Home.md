@@ -8,6 +8,7 @@ https://github.com/GoldenHippoMedia#your-repos-filter
 
 ![](https://s3.us-west-1.amazonaws.com/cdn.goldenhippo.com/img/phpfolderstructure.png)
 
+### CSS
 > `brightcove.css`
 > Default styles for brightcove<br>
 `colors.css`
@@ -20,6 +21,13 @@ https://github.com/GoldenHippoMedia#your-repos-filter
 > Network based css<br>
 `variables.css`
 > imports colors.css, fonts.css, and general.css ( only thing you need to import in your php file to have access to these three files is this file )<br>
+
+
+### JS
+> `network.js`
+> advertisement vs advertorial - ID to target ( network-adTitle )<br>
+> `videoHelpers.js`
+> brightcove functions to utilize
 
 
 
