@@ -30,6 +30,13 @@ https://github.com/GoldenHippoMedia#your-repos-filter
 > brightcove functions to utilize
 
 
+PHP Logic that you need to be aware of
+
+Network Parameter logic ( n=tba )<br>
+Carrying Parameters from page to page<br>
+Mobile/Desktop Redirect Code ( Remove this - Always going to put Mobile and Desktop pages together on one page) <br>
+Try to use old PHP pages - not much has changed since we started using our designs<br>
+Make sure the correct GTM container is on all the PHP pages - ( https://github.com/GoldenHippoMedia/TCR-funnel-set-up/wiki/GTM-Container-per-brand)<br>
 
 
 
