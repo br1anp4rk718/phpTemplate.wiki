@@ -32,11 +32,18 @@ https://github.com/GoldenHippoMedia#your-repos-filter
 
 PHP Logic that you need to be aware of
 
-Network Parameter logic ( n=tba )<br>
-Carrying Parameters from page to page<br>
-Mobile/Desktop Redirect Code ( Remove this - Always going to put Mobile and Desktop pages together on one page) <br>
-Try to use old PHP pages - not much has changed since we started using our designs<br>
-Make sure the correct GTM container is on all the PHP pages - ( https://github.com/GoldenHippoMedia/TCR-funnel-set-up/wiki/GTM-Container-per-brand)<br>
+* Network Parameter logic ( n=tba )<br>
+* Carrying Parameters from page to page<br>
+* Mobile/Desktop Redirect Code ( Remove this - Always going to put Mobile and Desktop pages together on one page) <br>
+* Try to use old PHP pages - not much has changed since we started using our designs<br>
+* Make sure the correct GTM container is on all the PHP pages - ( https://github.com/GoldenHippoMedia/TCR-funnel-set-up/wiki/GTM-Container-per-brand)<br>
+
+### Pieces that are required in order for PHP pages to work with TCR/SF
+
+-PHP Configs - https://docs.google.com/document/d/1fNuXlcZ9Z-Tq488XAcdK5bDb2-QhCsVmCT0FAPMoNPM/edit )
+-site.js - supports split testing and Funnel Event Tracking ( Lives on TCR App and is being served via GTM container to append the script to the PHP pages )
+
+
 
 
 
