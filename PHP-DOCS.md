@@ -14,7 +14,7 @@ https://github.com/GoldenHippoMedia#your-repos-filter
 `colors.css`
 > Brand Colors<br>
 `fonts.css`
-> font imports<br>
+> font imports/declarations<br>
 `general.css`
 > Breakpoint css rules and common classes we utilize<br>
 `networkSpecificBrightCoveCss.php`
