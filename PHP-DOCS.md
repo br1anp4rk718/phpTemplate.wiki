@@ -44,6 +44,7 @@ PHP Logic that you need to be aware of
 * Mobile/Desktop Redirect Code ( Remove this - Always going to put Mobile and Desktop pages together on one page) <br>
 * Try to use old PHP pages - not much has changed since we started using our designs<br>
 * Make sure the correct GTM container is on all the PHP pages - ( https://github.com/GoldenHippoMedia/TCR-funnel-set-up/wiki/GTM-Container-per-brand)<br>
+* Hardcoding all the product data and links
 
 ### Pieces that are required in order for PHP pages to work with TCR/SF
 
