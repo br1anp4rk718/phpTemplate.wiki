@@ -1,5 +1,12 @@
 Welcome to the phpTemplate wiki!
 
+Why are we making this temporary change?
+* Provides immediate revenue lift when testing vs TCR Angular App
+* Page Speed
+* Quicker Implementation for split tests
+* Bypass PCI procedure
+* Only will be implementing on pre purchase pages ( Article, Survey, Video, OS )
+
 
 PHP Repositories can be found here by domain name<br>
 https://github.com/GoldenHippoMedia#your-repos-filter
