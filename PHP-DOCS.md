@@ -11,6 +11,14 @@ Why are we making this temporary change?
 PHP Repositories can be found here by domain name<br>
 https://github.com/GoldenHippoMedia#your-repos-filter
 
+OR<br>
+
+https://dashboard.heroku.com/teams/golden-hippo-web/apps
+
+While heroku pipelines are down, if your PHP repos are being served on Heroku, please use the following steps to push
+1. Set up heroku as a git remote `heroku git:remote -a yourapp`
+2. Push using git push heroku main/master
+
 # If the repo that you're working on doesn't have this themes folder, please help to bring it in.
 Theme template here<br>
 https://github.com/br1anp4rk718/phpTemplate
@@ -80,6 +88,8 @@ https://dash.cloudflare.com/dd2df2fcc53385a4a22ccfaa2b3a057f/thehealthiestfat.co
 * Keep naming convention consistent with current best practices ( BOARD-TicketNumber )
 * Always branch off master/main
 * Nearsure Developers still need to get code approved to merge
+
+
 
 
 
